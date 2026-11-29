@@ -1,11 +1,10 @@
 ---
-layout: post
+layout: page
 title: "Gyūtan and Nelson–Barr axions: a short visit to Tohoku University"
-date: 2026-11-29 12:00:00+0900
-description: "Notes from a seminar visit to Sendai: a curious audience, an anomaly-free axion, and a dinner of grilled beef tongue."
-tags: talks
-categories: research
-thumbnail: assets/img/blog/gyutan.jpg
+description: "Seminar at Tohoku University, Sendai · 26 November 2026"
+permalink: /news/tohoku-visit/
+nav: false
+giscus_comments: true
 og_image: /assets/img/blog/gyutan.jpg
 ---
 
@@ -41,3 +40,5 @@ So I asked his student, **Junseok Lee**, a final-year PhD student and a very str
 This is what I like most about giving seminars and travelling between universities. You get to meet the people whose papers you read and admire, and to stay in touch with them. Sometimes those conversations grow into collaborations and new ideas.
 
 Sendai struck me as a beautiful city, but I had no time at all for sightseeing. Next time I'll stay longer.
+
+<p style="margin-top: 2rem;"><a href="{{ '/news/' | relative_url }}">← All news</a></p>
