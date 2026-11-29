@@ -11,7 +11,7 @@ og_image: /assets/img/blog/gyutan.jpg
 
 Last week I spent a little under three days in Sendai, a visit that was short but full. I arrived late on the evening of Wednesday, 25 November, gave a talk in the particle theory seminar series of Tohoku University the next afternoon, and flew back at noon on Friday.
 
-My host was Fuminobu Takahashi, professor of high-energy physics in the Department of Physics. The group is large and wonderfully diverse, with people from many countries and backgrounds, and it showed in the questions.
+My host was [Fuminobu Takahashi](https://sites.google.com/tohoku.ac.jp/fumi-takahashi), professor of high-energy physics in the Department of Physics. The group is large and wonderfully diverse, with people from many countries and backgrounds, and it showed in the questions.
 
 ## The seminar
 
@@ -22,7 +22,8 @@ I presented our recent work on [the anomaly-free axion-like particle in Nelson�
 After the seminar the group took me out to dinner at a local restaurant serving gyūtan, the grilled beef tongue Sendai is famous for. It came with rice, pickled cabbage and a clear oxtail soup.
 
 <div style="max-width: 560px; margin: 1.5rem auto;">
-{% include figure.liquid loading="lazy" path="assets/img/blog/gyutan.jpg" class="img-fluid rounded z-depth-1" alt="A gyūtan set meal: grilled beef tongue with pickled cabbage, rice and oxtail soup" caption="A typical gyūtan set meal. This photo is taken from the internet and is not of the dish I had." %}
+{% include figure.liquid loading="lazy" path="assets/img/blog/gyutan.jpg" class="img-fluid rounded z-depth-1" alt="A gyūtan set meal: grilled beef tongue with pickled cabbage, rice and oxtail soup" caption="A typical gyūtan set meal. This photo is not of the dish I had." %}
+<p style="text-align: center; font-size: 0.8rem; margin-top: -0.6rem;">Photo: <a href="https://en.hoshinoresorts.com/guide/area/hokkaidotohoku/miyagi/sendai/akiu_gyutan/" target="_blank" rel="noopener">Hoshino Resorts</a></p>
 </div>
 
 The conversation turned to the Japanese language. Many Japanese words are written with different characters but sound almost the same, and sometimes only the intonation changes the meaning. This makes the language tricky for foreigners. Takahashi-san's students, who come from China and Korea, joined in. The Chinese speakers recognised the same difficulty, while according to the Korean speakers Korean doesn't suffer from it in the same way.
