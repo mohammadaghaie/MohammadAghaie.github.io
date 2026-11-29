@@ -3,6 +3,7 @@
 #         logo (optional, file in assets/img/logos/; otherwise the venue's site icon is used),
 #         link (event page), slides (optional), upcoming (optional), abstract (optional),
 #         abstract_url (optional: page where the official abstract is published)
+#         notes (optional: site page with my notes about the talk)
 
 - year: 2026
   date: 26 Nov
@@ -12,6 +13,7 @@
   venue: Tohoku University, Sendai
   domain: www.tohoku.ac.jp
   link: http://www.tuhep.phys.tohoku.ac.jp/index-e.html
+  notes: /news/tohoku-visit/
   abstract: |
     The strong CP problem is one of the long-standing puzzles of the Standard Model. The Nelson-Barr mechanism provides an attractive solution through spontaneous CP violation while keeping the QCD vacuum angle effectively zero. In this talk, I will discuss a remarkable low-energy consequence of this mechanism: the natural emergence of a light axion-like particle (ALP).
 
@@ -27,6 +29,7 @@
   venue: Kavli IPMU, University of Tokyo, Kashiwa
   domain: www.ipmu.jp
   link: https://research.ipmu.jp/seminar/?seminar_id=3662
+  notes: /publications/uldm-self-interactions/#notes
   abstract: |
     Ultralight dark matter (ULDM) provides a compelling framework in which particle physics, astrophysics, and cosmology meet. In this talk, I will first briefly review the motivation for ULDM and some of its characteristic phenomenology, before focusing on bounds on ULDM self-interactions from cosmological and astrophysical observations.
 
