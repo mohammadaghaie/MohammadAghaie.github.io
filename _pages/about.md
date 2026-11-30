@@ -6,7 +6,7 @@ subtitle: Postdoctoral Researcher · <a href='https://www.osaka-u.ac.jp/en'>Univ
 
 profile:
   align: right
-  image: prof_pic.jpg
+  image: prof_pic.JPG # upper-case extension: the theme serves this exact file instead of recompressed copies
   image_circular: false # crops the image to make it circular
 
 selected_papers: true # shows the papers marked selected={true}: keep this to the 5 most recent
@@ -23,12 +23,15 @@ latest_posts:
   limit: 5
 ---
 
+<link rel="preload" as="image" href="{{ '/assets/img/welcome/background.jpg' | relative_url }}" fetchpriority="high">
 <style>
   .welcome { position: fixed; inset: 0; z-index: 5000; display: flex; align-items: center; justify-content: center; padding: 1.5rem;
-    background: linear-gradient(rgba(8, 14, 28, 0.35), rgba(8, 14, 28, 0.65)), url("{{ '/assets/img/welcome/background.jpg' | relative_url }}") center / cover no-repeat;
+    background-color: #0b1220;
+    background-image: linear-gradient(rgba(8, 14, 28, 0.35), rgba(8, 14, 28, 0.65)), url("{{ '/assets/img/welcome/background.jpg' | relative_url }}");
+    background-position: center; background-size: cover; background-repeat: no-repeat;
     color: #eef3fb; transition: opacity 0.6s ease, visibility 0.6s ease; overflow-y: auto; }
   .welcome.hidden { opacity: 0; visibility: hidden; }
-  .welcome-card { max-width: 640px; text-align: center; animation: welcome-rise 0.9s ease both; }
+  .welcome-card { max-width: 640px; text-align: center; animation: welcome-rise 0.5s ease-out both; }
   @keyframes welcome-rise { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: none; } }
   .welcome-portrait { display: block; margin: 0 auto; width: min(460px, 88vw, 52vh); height: auto; aspect-ratio: 2212 / 1661; border-radius: 16px;
     border: 3px solid rgba(255, 255, 255, 0.85);
@@ -55,11 +58,10 @@ latest_posts:
 </style>
 <script>
   (function () {
-    // Show the profile photo exactly as uploaded (no recompressed copies, no cropping); click opens it full size.
+    // The profile photo is served exactly as uploaded (no cropping, no recompression); clicking it opens it full size.
     var img = document.querySelector(".profile img");
     if (!img) return;
     var pic = img.closest("picture") || img;
-    pic.querySelectorAll && pic.querySelectorAll("source").forEach(function (n) { n.remove(); });
     var a = document.createElement("a");
     a.href = img.getAttribute("src"); a.target = "_blank"; a.rel = "noopener"; a.className = "profile-full"; a.title = "View full size";
     pic.parentNode.insertBefore(a, pic); a.appendChild(pic);
@@ -69,7 +71,7 @@ latest_posts:
 
 <div id="welcome" class="welcome" role="dialog" aria-modal="true" aria-label="Welcome">
 <div class="welcome-card">
-<img class="welcome-portrait" src="{{ '/assets/img/welcome/portrait-river.jpg' | relative_url }}" width="2212" height="1661" alt="Mohammad Aghaie">
+<img class="welcome-portrait" src="{{ '/assets/img/welcome/portrait-river-display.jpg' | relative_url }}" srcset="{{ '/assets/img/welcome/portrait-river-display.jpg' | relative_url }} 1400w, {{ '/assets/img/welcome/portrait-river.jpg' | relative_url }} 2212w" sizes="(max-width: 576px) 88vw, 460px" width="1400" height="1051" alt="Mohammad Aghaie" fetchpriority="high" decoding="async">
 <h1><b>Mohammad</b> Aghaie</h1>
 <div class="welcome-role">Theoretical physicist · University of Osaka</div>
 <div class="welcome-message"><em>What if the next clue to dark matter is hiding in a phenomenon we already know, one we simply haven't looked at in the right way?</em></div>
