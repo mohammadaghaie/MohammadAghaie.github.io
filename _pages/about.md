@@ -50,10 +50,26 @@ latest_posts:
   .welcome .welcome-links a span { font-size: 0.74rem; letter-spacing: 0.03em; line-height: 1.2; white-space: nowrap; color: inherit !important; }
   .welcome .welcome-links a:hover { color: #4fc3f7 !important; transform: translateY(-2px); }
   @media (max-width: 576px) { .welcome h1 { font-size: 2rem; } .welcome-message { font-size: 1.02rem; } .welcome .welcome-links a { min-width: 60px; } }
+  @media (min-width: 768px) { .profile { width: 40% !important; } }
+  .profile a.profile-full { display: block; cursor: zoom-in; }
 </style>
+<script>
+  (function () {
+    // Show the profile photo exactly as uploaded (no recompressed copies, no cropping); click opens it full size.
+    var img = document.querySelector(".profile img");
+    if (!img) return;
+    var pic = img.closest("picture") || img;
+    pic.querySelectorAll && pic.querySelectorAll("source").forEach(function (n) { n.remove(); });
+    var a = document.createElement("a");
+    a.href = img.getAttribute("src"); a.target = "_blank"; a.rel = "noopener"; a.className = "profile-full"; a.title = "View full size";
+    pic.parentNode.insertBefore(a, pic); a.appendChild(pic);
+    img.alt = "Mohammad Aghaie";
+  })();
+</script>
+
 <div id="welcome" class="welcome" role="dialog" aria-modal="true" aria-label="Welcome">
 <div class="welcome-card">
-<picture><source type="image/webp" sizes="(max-width: 576px) 88vw, 460px" srcset="{{ '/assets/img/welcome/portrait-river-800.webp' | relative_url }} 800w, {{ '/assets/img/welcome/portrait-river-1400.webp' | relative_url }} 1400w"><img class="welcome-portrait" src="{{ '/assets/img/welcome/portrait-river.jpg' | relative_url }}" width="2212" height="1661" alt="Mohammad Aghaie" onerror="this.onerror=null; this.previousElementSibling && this.previousElementSibling.remove();"></picture>
+<img class="welcome-portrait" src="{{ '/assets/img/welcome/portrait-river.jpg' | relative_url }}" width="2212" height="1661" alt="Mohammad Aghaie">
 <h1><b>Mohammad</b> Aghaie</h1>
 <div class="welcome-role">Theoretical physicist · University of Osaka</div>
 <div class="welcome-message"><em>What if the next clue to dark matter is hiding in a phenomenon we already know, one we simply haven't looked at in the right way?</em></div>
