@@ -30,7 +30,8 @@ latest_posts:
   .welcome.hidden { opacity: 0; visibility: hidden; }
   .welcome-card { max-width: 640px; text-align: center; animation: welcome-rise 0.9s ease both; }
   @keyframes welcome-rise { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: none; } }
-  .welcome-portrait { width: 170px; height: 170px; border-radius: 50%; object-fit: cover; border: 3px solid rgba(255, 255, 255, 0.85);
+  .welcome-portrait { display: block; margin: 0 auto; width: min(460px, 88vw, 52vh); height: auto; aspect-ratio: 2212 / 1661; border-radius: 16px;
+    border: 3px solid rgba(255, 255, 255, 0.85);
     box-shadow: 0 0 0 8px rgba(79, 195, 247, 0.15), 0 12px 40px rgba(0, 0, 0, 0.5); }
   .welcome h1 { font-size: 2.6rem; font-weight: 300; margin: 1.2rem 0 0.2rem; color: #fff; letter-spacing: 0.01em; }
   .welcome h1 b { font-weight: 700; }
@@ -48,11 +49,11 @@ latest_posts:
   .welcome .welcome-links a i { font-size: 1.45rem; height: 1.6rem; line-height: 1.6rem; color: inherit !important; }
   .welcome .welcome-links a span { font-size: 0.74rem; letter-spacing: 0.03em; line-height: 1.2; white-space: nowrap; color: inherit !important; }
   .welcome .welcome-links a:hover { color: #4fc3f7 !important; transform: translateY(-2px); }
-  @media (max-width: 576px) { .welcome h1 { font-size: 2rem; } .welcome-message { font-size: 1.02rem; } .welcome .welcome-links a { min-width: 60px; } .welcome-portrait { width: 130px; height: 130px; } }
+  @media (max-width: 576px) { .welcome h1 { font-size: 2rem; } .welcome-message { font-size: 1.02rem; } .welcome .welcome-links a { min-width: 60px; } }
 </style>
 <div id="welcome" class="welcome" role="dialog" aria-modal="true" aria-label="Welcome">
 <div class="welcome-card">
-<img class="welcome-portrait" src="{{ '/assets/img/welcome/portrait.jpg' | relative_url }}" alt="Mohammad Aghaie">
+<picture><source type="image/webp" sizes="(max-width: 576px) 88vw, 460px" srcset="{{ '/assets/img/welcome/portrait-river-800.webp' | relative_url }} 800w, {{ '/assets/img/welcome/portrait-river-1400.webp' | relative_url }} 1400w"><img class="welcome-portrait" src="{{ '/assets/img/welcome/portrait-river.jpg' | relative_url }}" width="2212" height="1661" alt="Mohammad Aghaie" onerror="this.onerror=null; this.previousElementSibling && this.previousElementSibling.remove();"></picture>
 <h1><b>Mohammad</b> Aghaie</h1>
 <div class="welcome-role">Theoretical physicist · University of Osaka</div>
 <div class="welcome-message"><em>What if the next clue to dark matter is hiding in a phenomenon we already know, one we simply haven't looked at in the right way?</em></div>
