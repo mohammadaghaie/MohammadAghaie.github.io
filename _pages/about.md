@@ -74,7 +74,7 @@ latest_posts:
 <img class="welcome-portrait" src="{{ '/assets/img/welcome/portrait-river-display.jpg' | relative_url }}" srcset="{{ '/assets/img/welcome/portrait-river-display.jpg' | relative_url }} 1400w, {{ '/assets/img/welcome/portrait-river.jpg' | relative_url }} 2212w" sizes="(max-width: 576px) 88vw, 460px" width="1400" height="1051" alt="Mohammad Aghaie" fetchpriority="high" decoding="async">
 <h1><b>Mohammad</b> Aghaie</h1>
 <div class="welcome-role">Theoretical physicist · University of Osaka</div>
-<div class="welcome-message"><em>What if the next clue to dark matter is hiding in a phenomenon we already know, one we simply haven't looked at in the right way?</em></div>
+<div class="welcome-message"><em>Most of the universe is dark. My hope is to find a way to shed some light on the dark sector.</em></div>
 <button class="welcome-enter" id="welcome-enter" type="button">Enter website</button>
 <div class="welcome-links">
 <a href="mailto:aghaie.sci@osaka-u.ac.jp" title="Email"><i class="fa-solid fa-envelope"></i><span>Email</span></a>
