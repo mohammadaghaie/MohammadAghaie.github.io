@@ -78,7 +78,7 @@ latest_posts:
 <button class="welcome-enter" id="welcome-enter" type="button">Enter website</button>
 <div class="welcome-links">
 <a href="mailto:aghaie.sci@osaka-u.ac.jp" title="Email"><i class="fa-solid fa-envelope"></i><span>Email</span></a>
-<a href="https://inspirehep.net/authors/2688235" title="INSPIRE"><i class="ai ai-inspire"></i><span>INSPIRE</span></a>
+<a href="https://inspirehep.net/literature?q=a%20Mohammad.Aghaie.1" title="INSPIRE"><i class="ai ai-inspire"></i><span>INSPIRE</span></a>
 <a href="https://scholar.google.com/citations?user=tKmk0DkAAAAJ" title="Google Scholar"><i class="ai ai-google-scholar"></i><span>Google Scholar</span></a>
 <a href="https://orcid.org/0009-0002-6945-2622" title="ORCID"><i class="ai ai-orcid"></i><span>ORCID</span></a>
 <a href="https://www.linkedin.com/in/mohammad-aghaie-070427233/" title="LinkedIn"><i class="fa-brands fa-linkedin"></i><span>LinkedIn</span></a>
@@ -113,7 +113,7 @@ Before coming to Osaka, I did my [PhD at the University of Pisa](https://phd2.df
 
 **Research interests:** dark matter · axions and ALPs · BSM phenomenology · indirect detection · cosmology · astroparticle theory.
 
-My full list of papers is on [INSPIRE](https://inspirehep.net/authors/2688235), [Google Scholar](https://scholar.google.com/citations?user=tKmk0DkAAAAJ) and [arXiv](https://arxiv.org/search/?searchtype=author&query=Aghaie%2C+Mohammad&order=-announced_date_first).
+My full list of papers is on [INSPIRE](https://inspirehep.net/literature?q=a%20Mohammad.Aghaie.1), [Google Scholar](https://scholar.google.com/citations?user=tKmk0DkAAAAJ) and [arXiv](https://arxiv.org/search/?searchtype=author&query=Aghaie%2C+Mohammad&order=-announced_date_first).
 
 <script>
   // Section titles: "latest news" and "latest publications".

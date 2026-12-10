@@ -35,7 +35,7 @@ nav_order: 8
     <p><i class="fa-solid fa-envelope"></i> <a href="mailto:aghaie.sci@osaka-u.ac.jp">aghaie.sci@osaka-u.ac.jp</a></p>
     <p><i class="fa-solid fa-building-columns"></i> University of Osaka<br><span style="margin-left: 1.4rem">Osaka, Japan</span></p>
     <p><i class="ai ai-orcid"></i> <a href="https://orcid.org/0009-0002-6945-2622">ORCID</a></p>
-    <p><i class="ai ai-inspire"></i> <a href="https://inspirehep.net/authors/2688235">INSPIRE</a></p>
+    <p><i class="ai ai-inspire"></i> <a href="https://inspirehep.net/literature?q=a%20Mohammad.Aghaie.1">INSPIRE</a></p>
     <p><i class="ai ai-google-scholar"></i> <a href="https://scholar.google.com/citations?user=tKmk0DkAAAAJ">Google Scholar</a></p>
     <p><i class="fa-brands fa-linkedin"></i> <a href="https://www.linkedin.com/in/mohammad-aghaie-070427233/">LinkedIn</a></p>
     <p><i class="fa-solid fa-users"></i> <a href="https://www-het.phys.sci.osaka-u.ac.jp/mem-e.html">Osaka particle theory group</a></p>
