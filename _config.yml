@@ -10,10 +10,7 @@ contact_note: >
   Email is the best way to reach me.
 description: >- # folded into one line, with no trailing newline (keeps the structured data valid)
   Mohammad Aghaie, theoretical physicist at the University of Osaka, working on dark matter, axions and physics beyond the Standard Model.
-footer_text: >
-  Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
-  Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
-  This website is maintained with the help of <a href="https://claude.ai" target="_blank" rel="noopener">Claude</a> (Anthropic).
+footer_text: # kept empty so the footer is a single short copyright line
 keywords: Mohammad Aghaie, physics, dark matter, axions, ALPs, BSM phenomenology, astroparticle physics, cosmology # add your own keywords or leave empty
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
 icon: favicon.png # the emoji used as the favicon (alternatively, provide image name in /assets/img/)

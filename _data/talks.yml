@@ -6,6 +6,24 @@
 #         notes (optional: site page with my notes about the talk)
 
 - year: 2026
+  date: 9 Dec
+  type: Talk
+  title: Self-Interaction Bounds on Ultralight Dark Matter Couplings to Matter
+  event: KEK-PH-LAT 2026, KEK Theory Meeting on Particle Physics Phenomenology and Lattice QCD
+  venue: KEK, Tsukuba
+  domain: www.kek.jp
+  link: https://conference-indico.kek.jp/event/376/
+
+- year: 2026
+  date: 7–8 Dec
+  type: Talk
+  title: Self-Interaction Bounds on Ultralight Dark Matter Couplings to Matter
+  event: HET Camp, Particle Physics Theory Group
+  venue: The University of Osaka
+  domain: www-het.phys.sci.osaka-u.ac.jp
+  link: https://www-het.phys.sci.osaka-u.ac.jp/
+
+- year: 2026
   date: 26 Nov
   type: Seminar
   title: Anomaly-free axion-like particle in Nelson-Barr models
