@@ -16,7 +16,7 @@ This is his personal academic website. Official profiles: [INSPIRE-HEP](https://
 
 ## Papers
 
-- [Neutron disappearance and the LZ nuclear recoil event](https://mohammadaghaie.github.io/publications/neutron-disappearance-lz/) (with A. Strumia, 2026)
+- [Neutron disappearance and the LZ nuclear recoil event](https://mohammadaghaie.github.io/publications/neutron-disappearance-lz/) (with A. Strumia, 2026); discussed in [Scientific American](https://www.scientificamerican.com/article/was-2026-the-year-we-finally-found-dark-matter/), December 2026, with an interview with M. Aghaie
 - [Anomaly-free axion-like particle in Nelson–Barr models](https://mohammadaghaie.github.io/publications/nelson-barr-alp/) (with R. Masuda and R. Sato, 2026)
 - [Self-interaction bounds on ultralight dark matter couplings to matter](https://mohammadaghaie.github.io/publications/uldm-self-interactions/) (with S. Li, 2026)
 - [A particle on a ring, or: how I learned to stop worrying and love θ-vacua](https://mohammadaghaie.github.io/publications/theta-vacua/) (with R. Sato, JHEP 2026)
