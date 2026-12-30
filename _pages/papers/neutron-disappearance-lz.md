@@ -11,6 +11,8 @@ giscus_comments: true
 {% bibliography --group_by none --query @*[key=Aghaie:2026neutron] %}
 </div>
 
+<p class="paper-media"><i class="fa-regular fa-newspaper"></i> <strong>In the media:</strong> <a href="https://www.scientificamerican.com/article/was-2026-the-year-we-finally-found-dark-matter/" target="_blank" rel="noopener"><em>Scientific American</em>, “Was 2026 the year we finally found dark matter?”</a> (28 December 2026)</p>
+
 <h4 class="paper-abstract-title">Abstract</h4>
 
 <p class="paper-abstract">The LZ experiment reported a nuclear recoil with anomalous energy ER=248 keV, around the typical neutron motion in xenon. This motivates interpreting the event as the disappearance of a bound neutron, either through spontaneous decay or a dark-matter-induced reaction. If the energy released is large, the predicted recoil spectrum is broad around the observed value; only ∼10% of xenon events avoid extra nuclear activity; the disappearance rate is target-independent and mildly constrained by oxygen experiments. In the special case of near-threshold DM-induced neutron disappearance, it can be open in xenon and closed in oxygen, the quiet fraction rises to ∼30%, the recoil spectrum turns into lines.</p>
